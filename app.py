@@ -23,6 +23,7 @@ def xem_dang_muon():
 def tra_thiet_bi(ma_tb, so_ngay_giu):
     pass
 
-
 if __name__ == "__main__":
     print("Quản lý thiết bị phòng Lab")
+    print("1. Mượn TB01:", muon_thiet_bi("TB01", "25S1020046", 3))
+    print("2. Mượn lại TB01 khi đang mượn:", muon_thiet_bi("TB01", "25S1020010", 2))
