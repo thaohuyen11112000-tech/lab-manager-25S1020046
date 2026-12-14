@@ -6,10 +6,15 @@ thiet_bi = [
     {"ma": "TB03", "ten": "Webcam", "nguoi_muon": None, "so_ngay": 0},
 ]
 
-
 def muon_thiet_bi(ma_tb, ma_sv, so_ngay):
-    pass
-
+    for tb in thiet_bi:
+        if tb["ma"] == ma_tb:
+            if tb["nguoi_muon"] is None:
+                tb["nguoi_muon"] = ma_sv
+                tb["so_ngay"] = so_ngay
+                return True
+            return False
+    return False
 
 def xem_dang_muon():
     pass
