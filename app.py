@@ -39,7 +39,7 @@ def tra_thiet_bi(ma_tb, so_ngay_giu):
             tb["nguoi_muon"] = None
             tb["so_ngay"] = 0
             return tien_phat
-    return -1
+    return -1 
 
 if __name__ == "__main__":
     print("Quản lý thiết bị phòng Lab")
